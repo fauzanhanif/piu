@@ -96,7 +96,7 @@ export function ProductCatalog({
                 onClick={() => onSelectItem(item)}
                 className="px-3 py-2 min-h-[40px] rounded-lg border border-[#DCD6CA] hover:border-[#4A201D] text-xs font-medium text-[#2A1D1B] transition-colors whitespace-nowrap cursor-pointer"
               >
-                Kustom
+                Customize Menu
               </button>
               <button
                 type="button"
