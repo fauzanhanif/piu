@@ -1,0 +1,8 @@
+{
+  "name": "Piu Matcha",
+  "description": "Piu Matcha — Handcrafted matcha latte, sea salt matcha, iced chocolate, dan milky way iced coffee dengan pemesanan online dan pembayaran instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
